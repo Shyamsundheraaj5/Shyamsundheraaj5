@@ -48,7 +48,7 @@ Internal employee expense reimbursement & approval API built with **FastAPI**, *
 
 ### Collaborative Contributions
 
-* **[Smart Attendance System]([https://github.com/Rishitgoyal06/Hackathon](https://github.com/Rishitgoyal06/Smart-Attandance-System-for-Rural-Schools):** Engineered the **Flask backend infrastructure**, including dynamic routing and database management. Developed the server-side logic to bridge the glassmorphism frontend with the facial recognition engine during a competitive hackathon environment.
+* **[Smart Attendance System](https://github.com/Rishitgoyal06/Smart-Attandance-System-for-Rural-Schools):** Engineered the **Flask backend infrastructure**, including dynamic routing and database management. Developed the server-side logic to bridge the glassmorphism frontend with the facial recognition engine during a competitive hackathon environment.
 * **[EV-Station-Finder](https://github.com/Rishitgoyal06/ev-station-finder/tree/main/ev-backend):** Contributed to backend API development and frontend integration. Gained experience in the fork-and-pull-request workflow and collaborative code reviews.
 
 ---
