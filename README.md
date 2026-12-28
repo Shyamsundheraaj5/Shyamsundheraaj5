@@ -38,6 +38,14 @@
 
 ---
 
+### Projects
+### [claims-ai](https://github.com/Shyamsundheraaj5/claims-ai)
+Internal employee expense reimbursement & approval API built with **FastAPI**, **PostgreSQL 16**, **SQLAlchemy 2.0**, **Alembic**, and **Google Gemini** (`gemini-3.5-flash-lite`).
+
+- **Role-based workflow (`employee` -> `reviewer` -> `admin`):** Receipt auto-fill & mobile capture, side-by-side reviewer queue (receipt preview vs. extracted values), admin console for roles/limits/audit history, and formula-safe CSV export.
+- **Data integrity & security:** `Decimal`/`NUMERIC(12, 2)` money, category limits & deadlines, duplicate detection, optimistic `version` locking, self-action blocks, DB-enforced append-only `audit_logs` trigger, login rate limiting, and explicit CORS.
+- **Delivery:** Vanilla HTML/CSS/JS frontend (no bundler), `Dockerfile` + `.dockerignore`, and GitHub Actions CI running `alembic upgrade head` + **37** pytest tests against PostgreSQL 16.
+
 ### Collaborative Contributions
 
 * **[Smart Attendance System](https://github.com/Rishitgoyal06/Hackathon):** Engineered the **Flask backend infrastructure**, including dynamic routing and database management. Developed the server-side logic to bridge the glassmorphism frontend with the facial recognition engine during a competitive hackathon environment.
