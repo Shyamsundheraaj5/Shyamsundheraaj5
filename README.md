@@ -1,63 +1,75 @@
-<div align="center">
+```text
+   ╭────────────────────╮    shyamsundheraaj@github
+   │   ╭────────────╮   │    ─────────────────────────────
+   │   │  >_  { }   │   │    role      Intern @ Core Integra
+   │   │            │   │    degree    B.Tech CSE (AI), Parul University
+   │   │  py · sql  │   │    base      Surat, India
+   │   ╰────────────╯   │    focus     Python APIs · Databases · Applied AI
+   ╰────────────────────╯    status    Open to connect & collaborate
+```
 
-# Shyamsundheraaj
-**Engineering Scalable Backends || API Development**
+> I build AI backends where the rules live in code and databases, not wishful prompts.
 
----
-
-*Computer Science Undergraduate specializing in AI, dedicated to building robust software and optimizing cloud-based environments. I focus on the intersection of algorithmic efficiency and reliable backend systems.*
-
----
-
-</div>
-
-### Focus & Objectives
-* **Academic:** Pursuing B.Tech in CSE (AI) • Batch of 2027.
-* **Problem Solving:** Following a **structured learning roadmap** (NeetCode 250) to master complex data structures and algorithmic patterns.
-* **Cloud Proficiency:** Actively working within the AWS ecosystem; currently targeting the **AWS Certified Cloud Practitioner (CLF-C02)**.
-* **Backend Development:** Building high-performance server-side applications with a focus on reliability and efficient data handling.
+[Portfolio](https://shyamsundheraaj.vercel.app/) · [LinkedIn](https://linkedin.com/in/shyamsundheraaj-s) · [LeetCode](https://leetcode.com/u/algoShyam) · [Shyamsundheraaj05@gmail.com](mailto:Shyamsundheraaj05@gmail.com)
 
 ---
 
-### Technical Ecosystem
+### Selected builds
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| **Backend & Auth** | ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens) |
-| **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
-| **Frontend** | `HTML` • `CSS` • `JavaScript` |
+#### **Resumate.ai** &nbsp;`Solo` · `Deployment ready`
+Evidence-grounded resume review that ties every suggestion to your exact bullet lines instead of inventing metrics. Deterministic Python rules lock down ATS (est.) and keyword matching; a structured LLM grades only impact and streams replies over SSE.
 
----
+```text
+PDF/DOCX ──► magic-byte + PyMuPDF ──► Python rules ──► Redis (24h/7d) ──► LangGraph SSE
+```
+[Source](https://github.com/Shyamsundheraaj5/MateAi)
 
-### My Contribution Streak
+<br />
 
-![snake gif](https://raw.githubusercontent.com/Shyamsundheraaj5/Shyamsundheraaj5/output/github-contribution-grid-snake-dark.svg)
+#### **claims-ai** &nbsp;`Solo` · `Live · Render + Neon`
+Employee expense reimbursement and approval workflow built to survive race conditions and bad data. Receipt scans pre-fill a form without saving; humans decide under optimistic version locks (`409 Conflict`), and a PostgreSQL trigger prevents editing past decisions.
 
----
+```text
+Receipt ──► Vision LLM prefill ──► Policy rules ──► 409 version lock ──► Immutable audit log
+```
+`28` REST endpoints · `5` PostgreSQL tables · `21` Alembic migrations · `39` CI tests on real PostgreSQL  
+[Live app](https://claims-ai.onrender.com/) · [API docs](https://claims-ai.onrender.com/docs) · [Source](https://github.com/Shyamsundheraaj5/claims-ai)
 
-### Projects
+<br />
 
-#### [claims-ai](https://github.com/Shyamsundheraaj5/claims-ai)
-Internal employee expense reimbursement & approval API built with **FastAPI**, **PostgreSQL 16**, **SQLAlchemy 2.0**, **Alembic**, and **Google Gemini** (`gemini-3.5-flash-lite`).
+#### **ChargeIQ** &nbsp;`Team project` · `Live · Vercel + Render`
+Three-service EV charging platform mapping `5,000+` stations across India with charger-type prediction, OSRM route planning, and a `40+` language assistant. My focus was the FastAPI station discovery and routing backend on Render.
 
-- **Role-based workflow (`employee` -> `reviewer` -> `admin`):** Receipt auto-fill & mobile capture, side-by-side reviewer queue (receipt preview vs. extracted values), admin console for roles/limits/audit history, and formula-safe CSV export.
-- **Data integrity & security:** `Decimal`/`NUMERIC(12, 2)` money, category limits & deadlines, duplicate detection, optimistic `version` locking, self-action blocks, DB-enforced append-only `audit_logs` trigger, login rate limiting, and explicit CORS.
-- **Delivery:** Vanilla HTML/CSS/JS frontend (no bundler), `Dockerfile` + `.dockerignore`, and GitHub Actions CI running `alembic upgrade head` + **37** pytest tests against PostgreSQL 16.
-
-### Collaborative Contributions
-
-* **[Smart Attendance System](https://github.com/Rishitgoyal06/Smart-Attandance-System-for-Rural-Schools):** Engineered the **Flask backend infrastructure**, including dynamic routing and database management. Developed the server-side logic to bridge the glassmorphism frontend with the facial recognition engine during a competitive hackathon environment.
-* **[EV-Station-Finder](https://github.com/Rishitgoyal06/ev-station-finder/tree/main/ev-backend):** Contributed to backend API development and frontend integration. Gained experience in the fork-and-pull-request workflow and collaborative code reviews.
-
----
-
-**Consistent daily practice beats short bursts of motivation.** I apply this through a steady-state approach to daily code commits, problem-solving streaks, and continuous technical learning.
+```text
+Next.js + Leaflet (Vercel) ──┬──► FastAPI + Places + OSRM (Render)   ← my focus
+                             └──► Flask + Multilingual LLM via Groq (Render)
+```
+[Live app](https://ev-station-finder-eight.vercel.app/) · [Source](https://github.com/Shyamsundheraaj5/chargeiq)
 
 ---
 
-### Connect with me:
+### Stack
 
-<a href="https://linkedin.com/in/shyamsundheraaj-s" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:shyamsundheraaj05@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+```text
+stack/
+├── backend   Python · FastAPI · Pydantic · SQLAlchemy · Alembic · SSE · Argon2/OAuth/JWT · Flask · Java
+├── ai        LangGraph · LangChain · LLM APIs · pgvector · Tavily · LangSmith (PII-masked)
+├── data      PostgreSQL · Redis · Neon · SQL · MySQL · SQLite
+├── web       React · Next.js · TypeScript · JavaScript · Tailwind CSS · Leaflet · OSRM · Framer Motion · Vite
+└── infra     Docker · GitHub Actions · pytest · Render · Vercel · Git · Linux
+```
+
+---
+
+### Highlights
+
+```text
+experience    Intern @ Core Integra Global Services Pvt. Ltd. (Jan 2027 – Present)
+education     B.Tech CSE (AI), Parul University (2023 – 2027 · CGPA 7.63)
+hackathons    Smart India Hackathon (University Selected) · HackVerse, Vadodara
+certificates  NPTEL IoT (Silver · 77/100) · AWS Educate GenAI (Verified)
+```
+
+---
+
+<sub>Deterministic rules first. Strict schemas always. Real database tests before shipping.</sub>
